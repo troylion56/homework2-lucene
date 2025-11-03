@@ -1,0 +1,7 @@
+Contenuto estratto da Wikipedia per l'argomento: Intelligenza artificiale
+----------------------------------------------------------
+
+L'intelligenza artificiale (in sigla italiana IA o inglese AI) è la capacità o il tentativo di un sistema artificiale (tipicamente un sistema informatico o di un sistema di automazione) di simulare una generica forma di intelligenza naturale.
+Lo standard ISO/IEC 42001:2023 Information technology - Artificial intelligence Management System (AIMS) ha definito l'intelligenza artificiale come «la capacità di un sistema di mostrare capacità umane quali il ragionamento, l'apprendimento, la pianificazione e la creatività».
+Con "intelligenza artificiale" viene chiamata spesso e impropriamente l'intelligenza artificiale generativa, che è invece solamente un particolare tipo di intelligenza artificiale, che ha lo scopo di creare testi, immagini, audio, video o altri contenuti rispondendo a richieste dell'utente.
+L'etica dell'intelligenza artificiale è una disciplina discussa tra scienziati e filosofi, che presenta numerosi aspetti sia teorici che pratici.

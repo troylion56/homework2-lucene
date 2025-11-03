@@ -1,0 +1,32 @@
+    version 8.11.1
+    min version 8.11.1
+    number of documents 100
+    uses compound file true
+    diagnostics 10
+      key os
+      value Linux
+      key java.vendor
+      value Oracle Corporation
+      key java.version
+      value 25.0.1
+      key java.vm.version
+      value 25.0.1+8-LTS-27
+      key lucene.version
+      value 8.11.1
+      key os.arch
+      value amd64
+      key java.runtime.version
+      value 25.0.1+8-LTS-27
+      key source
+      value flush
+      key os.version
+      value 6.12.48+deb13-amd64
+      key timestamp
+      value 1762114763075
+    attributes 0
+    files 2
+      file _1.si
+      file _1.scf
+    id ~VТо”±ш З2П¬э
+    sort 0
+checksum 00000000001207505212
